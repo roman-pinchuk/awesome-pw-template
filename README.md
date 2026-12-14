@@ -15,26 +15,26 @@ approach for both UI and API testing.
 ## Dynamic Dependency & Security Matrix
 
 <details>
-<summary>Click to expand (9 outdated, 42 vulnerabilities: 8 critical, 9 high, 25 medium)</summary>
+<summary>Click to expand (10 outdated, 42 vulnerabilities: 8 critical, 9 high, 25 medium)</summary>
 
 | Dependency                        | Type            | Requested Version | Security Status                       | Latest npm Version |
 | :-------------------------------- | :-------------- | :---------------- | :------------------------------------ | :----------------- |
 | **@dotenvx/dotenvx**              | devDependencies | `^2.38.2`         | 🔴 2 critical, 🔴 1 high, 🟡 1 medium | `2.38.2`           |
 | **@eslint/js**                    | devDependencies | `^10.0.1`         | 🟢 No findings in supplied report     | `10.0.1`           |
-| **@playwright/test**              | devDependencies | `1.64.1`          | 🟢 No findings in supplied report     | `1.65.2` ⚠️        |
-| **@types/node**                   | devDependencies | `^26.6.6`         | 🟢 No findings in supplied report     | `26.6.11` ⚠️       |
-| **allure**                        | devDependencies | `^3.33.0`         | 🔴 2 high, 🟡 8 medium                | `3.33.0`           |
+| **@playwright/test**              | devDependencies | `1.64.1`          | 🟢 No findings in supplied report     | `1.66.0` ⚠️        |
+| **@types/node**                   | devDependencies | `^26.6.6`         | 🟢 No findings in supplied report     | `26.6.12` ⚠️       |
+| **allure**                        | devDependencies | `^3.33.0`         | 🔴 2 high, 🟡 8 medium                | `3.34.1` ⚠️        |
 | **allure-playwright**             | devDependencies | `^3.15.0`         | 🟢 No findings in supplied report     | `3.16.0` ⚠️        |
-| **eslint**                        | devDependencies | `^10.15.0`        | 🔴 2 critical, 🔴 2 high, 🟡 3 medium | `10.16.0` ⚠️       |
+| **eslint**                        | devDependencies | `^10.15.0`        | 🔴 2 critical, 🔴 2 high, 🟡 3 medium | `10.17.0` ⚠️       |
 | **eslint-plugin-playwright**      | devDependencies | `^2.12.2`         | 🔴 2 critical, 🔴 2 high, 🟡 3 medium | `2.12.2`           |
 | **lint-staged**                   | devDependencies | `^17.6.1`         | 🟡 1 medium                           | `17.7.0` ⚠️        |
 | **pino**                          | dependencies    | `^10.4.0`         | 🟢 No findings in supplied report     | `10.4.0`           |
 | **pino-pretty**                   | dependencies    | `^13.2.0`         | 🟢 No findings in supplied report     | `13.2.0`           |
 | **playwright-ctrf-json-reporter** | devDependencies | `^0.2.0`          | 🟡 5 medium                           | `0.4.0` ⚠️         |
-| **prettier**                      | devDependencies | `^3.10.1`         | 🟢 No findings in supplied report     | `3.10.2` ⚠️        |
+| **prettier**                      | devDependencies | `^3.10.1`         | 🟢 No findings in supplied report     | `3.10.3` ⚠️        |
 | **simple-git-hooks**              | devDependencies | `^2.14.0`         | 🟢 No findings in supplied report     | `2.14.0`           |
 | **typescript**                    | devDependencies | `^6.0.3`          | 🟢 No findings in supplied report     | `7.0.2` ⚠️         |
-| **typescript-eslint**             | devDependencies | `8.73.0`          | 🔴 2 critical, 🔴 2 high, 🟡 4 medium | `8.74.0` ⚠️        |
+| **typescript-eslint**             | devDependencies | `8.73.0`          | 🔴 2 critical, 🔴 2 high, 🟡 4 medium | `8.75.0` ⚠️        |
 | **zod**                           | devDependencies | `^4.6.7`          | 🟢 No findings in supplied report     | `4.6.7`            |
 
 </details>
