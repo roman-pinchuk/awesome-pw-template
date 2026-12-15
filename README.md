@@ -15,11 +15,11 @@ approach for both UI and API testing.
 ## Dynamic Dependency & Security Matrix
 
 <details>
-<summary>Click to expand (6 outdated, 26 vulnerabilities: 8 critical, 8 high, 10 medium)</summary>
+<summary>Click to expand (6 outdated, 22 vulnerabilities: 6 critical, 7 high, 9 medium)</summary>
 
 | Dependency                        | Type            | Requested Version | Security Status                       | Latest npm Version |
 | :-------------------------------- | :-------------- | :---------------- | :------------------------------------ | :----------------- |
-| **@dotenvx/dotenvx**              | devDependencies | `^2.38.2`         | 🔴 2 critical, 🔴 1 high, 🟡 1 medium | `2.38.2`           |
+| **@dotenvx/dotenvx**              | devDependencies | `^2.38.2`         | 🟢 No findings in supplied report     | `2.38.2`           |
 | **@eslint/js**                    | devDependencies | `^10.0.1`         | 🟢 No findings in supplied report     | `10.0.1`           |
 | **@playwright/test**              | devDependencies | `1.64.1`          | 🟢 No findings in supplied report     | `1.66.0` ⚠️        |
 | **@types/node**                   | devDependencies | `^26.6.12`        | 🟢 No findings in supplied report     | `26.6.12`          |
