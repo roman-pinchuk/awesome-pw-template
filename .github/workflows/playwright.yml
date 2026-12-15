@@ -166,7 +166,7 @@ jobs:
           pattern: raw-ctrf-*
           merge-multiple: true
       - name: Publish CTRF Summary
-        uses: ctrf-io/github-test-reporter@v1.3.2
+        uses: ctrf-io/github-test-reporter@v1.5.0
         with:
           report-path: 'ctrf-*.json'
           summary-report: true
