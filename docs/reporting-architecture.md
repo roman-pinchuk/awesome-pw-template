@@ -70,11 +70,10 @@ generated report into a numbered directory, retains the newest 20 valid report
 directories. The combined site exposes the latest report at `/allure/`.
 
 The `report-site` job runs `allure generate` over the combined results. The
-separate `allure-quality-gate` job runs `allure quality-gate` against the same
-downloaded results and exposes its exit status as a dedicated CI check. It
-requires a 100% success rate and at least 70 tests. A quality-gate failure makes
-CI red but does not prevent the report from being generated or deployed;
-deployment is blocked only when report generation fails.
+Allure quality gate is evaluated during generation, requiring a 100% success
+rate and at least 70 tests, and its result is included in the report. When the
+gate fails, the workflow still publishes the generated report; actual report
+generation errors block deployment. Test job failures continue to make CI red.
 
 ## Pages Site and Retention
 

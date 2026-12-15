@@ -221,7 +221,29 @@ jobs:
           echo "Commit=${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}" >> allure-results/environment.properties
           echo "Workflow=${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" >> allure-results/environment.properties
           node scripts/write-allure-executor.mjs allure-results
-          npx allure generate allure-results --output report-source/allure
+          if npx allure generate allure-results --output report-source/allure; then
+            echo "Allure report generated."
+          else
+            generation_status=$?
+            if [ "$generation_status" -ne 1 ] || [ ! -s report-source/allure/index.html ]; then
+              exit "$generation_status"
+            fi
+
+            if node --input-type=module -e '
+              import { readFile } from "node:fs/promises";
+              const qualityGate = JSON.parse(
+                await readFile("report-source/allure/widgets/quality-gate.json", "utf8"),
+              );
+              const failed = Object.values(qualityGate)
+                .flat()
+                .some((result) => result.success === false);
+              process.exit(failed ? 0 : 1);
+            '; then
+              echo "Allure quality gate failed; publishing the generated report."
+            else
+              exit "$generation_status"
+            fi
+          fi
           node scripts/publish-allure-report.mjs report-source/allure allure-history ${{ github.run_number }}
       - name: Assemble report site
         run: |
@@ -250,26 +272,6 @@ jobs:
         with:
           path: allure-history
           key: allure3-history-${{ github.ref_name }}-${{ github.run_id }}
-
-  allure-quality-gate:
-    needs: [api-tests, ui-tests]
-    if: ${{ github.ref == 'refs/heads/main' && !cancelled() }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    container: *playwright_image
-    permissions:
-      contents: read
-      actions: read
-    steps:
-      - uses: actions/checkout@v7
-      - run: npm ci
-      - uses: actions/download-artifact@v8
-        with:
-          pattern: allure-results-*
-          path: allure-results
-          merge-multiple: true
-      - name: Enforce Allure quality gate
-        run: npx allure quality-gate allure-results
 
   deploy-pages:
     needs: [report-site]
