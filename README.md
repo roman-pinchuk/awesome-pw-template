@@ -15,7 +15,7 @@ approach for both UI and API testing.
 ## Dynamic Dependency & Security Matrix
 
 <details>
-<summary>Click to expand (7 outdated, 14 vulnerabilities: 4 high, 10 medium)</summary>
+<summary>Click to expand (4 outdated, 14 vulnerabilities: 4 high, 10 medium)</summary>
 
 | Dependency                        | Type            | Requested Version | Security Status                   | Latest npm Version |
 | :-------------------------------- | :-------------- | :---------------- | :-------------------------------- | :----------------- |
@@ -25,16 +25,16 @@ approach for both UI and API testing.
 | **@types/node**                   | devDependencies | `^26.6.12`        | 🟢 No findings in supplied report | `26.6.12`          |
 | **allure**                        | devDependencies | `^3.34.1`         | 🔴 1 high, 🟡 2 medium            | `3.34.1`           |
 | **allure-playwright**             | devDependencies | `^3.16.0`         | 🟢 No findings in supplied report | `3.16.0`           |
-| **eslint**                        | devDependencies | `^10.16.0`        | 🔴 1 high, 🟡 2 medium            | `10.17.0` ⚠️       |
-| **eslint-plugin-playwright**      | devDependencies | `^2.12.2`         | 🔴 1 high, 🟡 2 medium            | `2.12.3` ⚠️        |
+| **eslint**                        | devDependencies | `^10.17.0`        | 🔴 1 high, 🟡 2 medium            | `10.17.0`          |
+| **eslint-plugin-playwright**      | devDependencies | `^2.12.3`         | 🔴 1 high, 🟡 2 medium            | `2.12.3`           |
 | **lint-staged**                   | devDependencies | `^17.7.0`         | 🟡 1 medium                       | `17.7.1` ⚠️        |
 | **pino**                          | dependencies    | `^10.4.0`         | 🟢 No findings in supplied report | `10.4.0`           |
 | **pino-pretty**                   | dependencies    | `^13.2.0`         | 🟢 No findings in supplied report | `13.2.0`           |
 | **playwright-ctrf-json-reporter** | devDependencies | `^0.4.0`          | 🟢 No findings in supplied report | `0.4.0`            |
-| **prettier**                      | devDependencies | `^3.10.2`         | 🟢 No findings in supplied report | `3.10.3` ⚠️        |
+| **prettier**                      | devDependencies | `^3.10.3`         | 🟢 No findings in supplied report | `3.10.3`           |
 | **simple-git-hooks**              | devDependencies | `^2.14.0`         | 🟢 No findings in supplied report | `2.14.0`           |
 | **typescript**                    | devDependencies | `^6.0.3`          | 🟢 No findings in supplied report | `7.1.2` ⚠️         |
-| **typescript-eslint**             | devDependencies | `8.75.0`          | 🔴 1 high, 🟡 3 medium            | `8.76.0` ⚠️        |
+| **typescript-eslint**             | devDependencies | `8.76.0`          | 🔴 1 high, 🟡 3 medium            | `8.77.0` ⚠️        |
 | **zod**                           | devDependencies | `^4.6.7`          | 🟢 No findings in supplied report | `4.6.7`            |
 
 </details>
